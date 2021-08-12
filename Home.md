@@ -10,5 +10,6 @@ Some things worth mentioning:
 3. You can copy the `HushAlex.jar` file to your Startup folder, so it runs automatically when you boot up. To do this, press `Windows+R` then type `shell:startup`, and copy the jar file to this location, and you're set.
 
 A word of caution, I haven't yet thoroughly tested how it behaves when you put your PC to sleep, so if it keeps waking your PC up from sleep, just stop the program and leave your feedback in Issues and I'll try to fix it as soon as I can.
-
+![Monke](https://imgur.com/Punu6Gt)
+Here's a little something for your troubles.
 Enjoy, and stay safe!
