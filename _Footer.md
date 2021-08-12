@@ -1,1 +1,0 @@
-![Monke](https://imgur.com/Punu6Gt)
